@@ -1,0 +1,28 @@
+{
+  "title": "Formal Resolution of Open Problem 39 (Basheer, Ahmad & Ali, 2022): Classification of Irreducible Polynomials in n-Cyclic Refined Neutrosophic Polynomial Rings",
+  "description": "<p>This work resolves Open Problem 39 (FORM-20223) from A. Alrida Basheer, Katy D. Ahmad, and Rozina Ali, <em>On Some Open Problems About n-Cyclic Refined Neutrosophic Rings And Number Theory</em> (<em>Journal of Neutrosophic and Fuzzy Systems</em> 3(2), 2022, pp. 37–42, DOI 10.54216/jnfs.030204), asking to find and characterize irreducible polynomials in the <em>n</em>-cyclic refined neutrosophic polynomial ring <em>R</em>ₙ(<em>I</em>)[<em>X</em>] for any nontrivial commutative unital ring <em>R</em> and <em>n</em> ≥ 1.</p><p>Via the canonical isomorphism <em>R</em>ₙ(<em>I</em>)[<em>X</em>] ≅ <em>R</em>[<em>X</em>] × <em>R</em>[<em>C</em>ₙ][<em>X</em>], we prove that <em>P</em> is irreducible iff one component is irreducible and the other is a unit. Consequently, no classical non-unit <em>f</em>(<em>X</em>) ∈ <em>R</em>[<em>X</em>] is ever irreducible in <em>R</em>ₙ(<em>I</em>)[<em>X</em>], factoring as (<em>f</em> + (1 − <em>f</em>)<em>I</em>ₙ)(1 + (<em>f</em> − 1)<em>I</em>ₙ). Over a field <em>F</em> with char(<em>F</em>) ∤ <em>n</em>, <em>F</em>[<em>C</em>ₙ] ≅ ∏ⱼ <em>K</em>ⱼ is a product of field extensions, so <em>P</em> is irreducible iff one component is classically irreducible and all others are nonzero constants (all units are constant; no constant is irreducible). In the modular case char(<em>F</em>) = <em>p</em> ∣ <em>n</em>, local Artinian factors <em>K</em>ⱼ[<em>t</em>]/(<em>t</em>^<em>q</em>) arise: we characterize units (<em>u</em> mod <em>t</em> ∈ <em>K</em>×), prove constant irreducibles and non-constant units of every degree <em>d</em> ≥ 1 exist, classify irreducibles in (<em>t</em>), prove lifting, Hensel reducibility, and an Eisenstein criterion (e.g. <em>X</em>^<em>e</em> + <em>t</em> is irreducible for <em>e</em> ≥ 2), and give a complete dichotomy for <em>F</em>₂(<em>I</em>)[<em>X</em>].</p><p>All theorems are machine-checked in <code>NeutrosophicIrreduciblePoly.lean</code> (3,259 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/neutrosophic-irreducible-poly-op39-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "neutrosophic rings",
+    "irreducible polynomials",
+    "polynomial rings",
+    "Eisenstein criterion",
+    "Artinian rings",
+    "commutative algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/jnfs.030204",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

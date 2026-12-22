@@ -1,6 +1,6 @@
 # Complete Resolution of Open Problem 39: Irreducible Polynomials in $`n`$-Cyclic Refined Neutrosophic Rings
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542904.svg)](https://doi.org/10.5281/zenodo.25542904)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223%20(PR%20%235019)-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5019)
 
@@ -45,3 +45,9 @@ Let $`R`$ be a nontrivial commutative ring with $`1`$, let $`n \ge 1`$, and let 
 ```bash
 python verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542904](https://doi.org/10.5281/zenodo.25542904)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542903](https://doi.org/10.5281/zenodo.25542903)
+- **Zenodo Record:** https://zenodo.org/record/25542904
