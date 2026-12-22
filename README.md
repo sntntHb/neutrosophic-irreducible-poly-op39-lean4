@@ -2,7 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223%20(PR%20%235019)-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5019)
 
 This directory contains a complete mathematical resolution and standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) formalization of **Open Problem 39** from:
 
